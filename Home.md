@@ -10,5 +10,5 @@
 ## 프로젝트 및 스터디 구성원   
 
 |  [김남혁](https://github.com/skaurl)  | [우종빈](https://github.com/JongbinWoo)  |   [조민정](https://github.com/happyBeagle)  | 
-| :----------: |  :--------:  |  :---------: |  :---------: | :---------: | :---------: |
+| :----------: |  :--------:  |  :---------: | 
 | ![](https://avatars2.githubusercontent.com/u/55614265?s=400&u=e6180ace1609fd53eb4fb0dd14dc4f6783a686d9&v=4)|![](https://avatars2.githubusercontent.com/u/44800643?s=460&v=4)|![](https://avatars1.githubusercontent.com/u/68745983?s=400&v=4)|
