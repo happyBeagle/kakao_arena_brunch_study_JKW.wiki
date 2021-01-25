@@ -1,0 +1,21 @@
+# 2주차  
+## 첫번째 모임  
+> 2021년 01월 25일
+### 이번주 계획
+- 추천시스템 공부
+  - https://www.youtube.com/watch?v=43gb7WK56Sk 
+  - 1.28 (목)까지 완료
+- 대회 및 브런치 이해
+
+### 진행 사항
+- git 협업 규칙
+  - branch 규칙
+    - 이름_용도 (ex. JongbinW00_playground)
+    - 참고자료 : https://backlog.com/git-tutorial/kr/stepup/stepup2_2.html
+  - collision 책임
+    - 본인이 최대한 해결해본다.
+- 코딩 컨벤션
+  - PEP8 : https://www.python.org/dev/peps/pep-0008/
+  
+### 정리
+- 다음 모임(1.28)까지 추천 시스템 기본적인 공부 및 대회에 대한 공부해오기
