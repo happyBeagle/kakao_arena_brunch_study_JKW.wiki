@@ -48,5 +48,13 @@
 - 협업 필터링(collaborative filtering, Base Model) : 
 - 콘텐츠 기반 필터링(content-based filtering) : 
 
+- read
+- metadata
+- users
+
+- contents
+
+- magazine
+
 ### 정리
 - 다음 모임(2.1)까지 EDA(Exploratory Data Analysis) 해보기
