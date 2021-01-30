@@ -42,11 +42,17 @@
 > 2021년 01월 30일 토요일
 
 ### 이번주 계획
-- 
+- 각자 선택한 학습모델 학습하고 공유하기
+- EDA
 
-### 진행 사항
-- 협업 필터링(collaborative filtering, Base Model) : 
-- 콘텐츠 기반 필터링(content-based filtering) : 
+### 진행 사항  
+- 각자 해보고 싶은 추천 모델을 찾아보고 선택해보았다. 
+- 서로 하고 싶은 것들이 달라 각자 모델을 학습하고 개발해본 후 공유하기로 하였다.    
+    - 김남혁님 : Doc2Vec
+    - 우종빈님 : Neural Graph Collaborative Filtering
+    - 조민정님 : Document Context-Aware Recommendation
+- EDA를 시작하자.
+
 
 ### 정리
 - 다음 모임(2.1)까지 EDA(Exploratory Data Analysis) 해보기
