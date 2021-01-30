@@ -35,3 +35,18 @@
 
 ### 정리
 - 다음 모임(1.30)까지 브런치 및 협업 필터링 알고리즘 조사해오기
+
+
+
+## 세번째 모임
+> 2021년 01월 30일 토요일
+
+### 이번주 계획
+- 
+
+### 진행 사항
+- 협업 필터링(collaborative filtering, Base Model) : 
+- 콘텐츠 기반 필터링(content-based filtering) : 
+
+### 정리
+- 다음 모임(2.1)까지 EDA(Exploratory Data Analysis) 해보기
