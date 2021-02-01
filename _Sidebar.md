@@ -4,5 +4,4 @@
 ### 1. 프로젝트 방향 설정하기
 - [boostCamp 1주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-1%EC%A3%BC%EC%B0%A8)
 - [boostCamp 2주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-2%EC%A3%BC%EC%B0%A8)
-- [boostCamp 3주차]
-(https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-3주차)
+- [boostCamp 3주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-3주차)
