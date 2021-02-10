@@ -6,5 +6,7 @@
 ### 2. 추천 시스템 분석 입문
 - [boostCamp 2주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-2주차)
 ### 3. EDA(Exploratory Data Analysis)
-- [boostCamp 3주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-3주차)   
+- [boostCamp 3주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-3주차)
+### 4. EDA(Exploratory Data Analysis) & Base Code
+- [boostCamp 4주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-4주차)
 ## [발표 & 학습자료](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/issues/1)
