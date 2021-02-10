@@ -2,7 +2,7 @@
 > 2021년 02월 10일 수요일
 
 ### 이번주 계획
-- EDA(Exploratory Data Analysis) & 
+- EDA(Exploratory Data Analysis) 문서화 & 
 
 ### 진행 사항
 - 김남혁 : [Doc2Vec](https://arxiv.org/pdf/1405.4053.pdf) 논문 리뷰, [Base Code](https://github.com/kakao-arena/brunch-article-recommendation) 리뷰
