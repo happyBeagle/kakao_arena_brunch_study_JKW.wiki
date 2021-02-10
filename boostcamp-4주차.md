@@ -5,7 +5,7 @@
 - EDA(Exploratory Data Analysis) & 
 
 ### 진행 사항
-- 김남혁 : Doc2Vec 논문 리뷰([Distributed Representations of Sentences and Documents](https://arxiv.org/pdf/1405.4053.pdf)), [Base Code](https://github.com/kakao-arena/brunch-article-recommendation)
+- 김남혁 : Doc2Vec 논문 리뷰([Distributed Representations of Sentences and Documents](https://arxiv.org/pdf/1405.4053.pdf)), [Base Code](https://github.com/kakao-arena/brunch-article-recommendation) 리뷰
 - 우종빈 : 
 - 조민정 : 
 
