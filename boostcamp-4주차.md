@@ -1,4 +1,4 @@
-## 첫번째 모임
+## 첫 번째 모임
 > 2021년 02월 10일 수요일
 
 ### 이번주 계획
@@ -16,3 +16,20 @@
 - 다음 모임(2.15)까지 EDA(Exploratory Data Analysis) 문서화 & Base Code 리뷰 해보기
 
 
+
+## 두 번째 모임
+> 2021년 02월 15일 월요일
+
+### 이번주 계획
+- EDA(Exploratory Data Analysis) 문서화 & Base Code 공부
+- EDA - 목요일 : 초안, 토요일 : 탈고
+- EDA는 issue에 업로드할 계획
+
+### 진행 사항
+- 김남혁 : Doc2Vec 논문 번역
+- 우종빈 : transformer 구현 공부 및 논문 읽기
+- 조민정 : 논문 공부 및 논문의 CNN을 구현해보는 것을 목표
+
+### 정리
+- 다음 모임(2.18)까지 EDA(Exploratory Data Analysis) 문서화 & Base Code 리뷰 해보기
+- 2월 27일 토요일까지 모델 초안을 만드는 것을 목표
