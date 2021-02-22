@@ -9,4 +9,6 @@
 - [boostCamp 3주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-3주차)
 ### 4. EDA(Exploratory Data Analysis) & Base Code
 - [boostCamp 4주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-4주차)
+### 4. Modeling
+- [boostCamp 5주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-5주차)
 ## [발표 & 학습자료](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/issues/1)
