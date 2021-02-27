@@ -41,9 +41,10 @@
 
 - 조민정 :
   - Prototype을 만들기는 했으나, 데이터 전처리가 필요해서 해당 작업을 진행 중
-  - content data에 embedding을 해서 input값으로 넣어줄 계획
-  - Doc2Vec의 vector를 input값으로 사용해보면 좋지 않을까?
-  - CNN 대신에 다른 알고리즘을 사용해봐도 좋을 것 같다.
+  - CNN에 들어갈 content data는 대회에서 주어진 data파일의 형태소 분석 데이터를 전처리하여 사용할 예정
+  - PLUS : 
+     - CNN의 train data를 doc2vec에서 학습한 값을 활용하여 학습
+     - CNN 대신 다른 모델을 활용하여 학습
 
 ### 다음주 계획
 
