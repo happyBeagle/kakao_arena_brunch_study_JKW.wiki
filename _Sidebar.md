@@ -12,4 +12,6 @@
 ### 5. Modeling
 - [boostCamp 5주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-5주차)
 - [boostCamp 6주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-6주차)
+- [boostCamp 7주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-7주차)
+
 ## [발표 & 학습자료](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/issues/1)
