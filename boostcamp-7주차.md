@@ -3,19 +3,23 @@
 
 ### 진행 사항
 - 김남혁 : 
-  - 파이프라인 초안 : 
-
-
-config.py : 데이터 경로 설정
-preprocessing.py : model 학습을 위한 전처리 
-model_1.py : 김남혁 님의 추천 시스템
-model_2.py : 우종빈 님의 추천 시스템
-model_3.py : 조민정 님의 추천 시스템
-ensemble.py : model_1.py + model_2.py + model_3.py
-evaluate.py : 
-run.py : 
-util.py : 
-
+  - 파이프라인
+```
+$> tree -d
+.
+├── config.py : 경로 설정
+├── preprocessing.py : model 학습을 위한 전처리
+├── /model
+│      ├── model_1.py : 김남혁 님의 추천 시스템
+│      ├── model_2.py : 우종빈 님의 추천 시스템
+│      └── model_3.py : 조민정 님의 추천 시스템
+├── ensemble.py : model_1.py + model_2.py + model_3.py
+├── evaluate.py : MAP, NDCG, EntDiv
+├── run.py : 
+├── /recommend
+│      └── requirements.txt
+└── util.py : 
+``` 
 
 - 우종빈 : 
 
