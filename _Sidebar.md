@@ -16,5 +16,5 @@
 ### 6. 추천 시스템 성능 개선 및 파이프라인 구축
 - [boostCamp 8주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-8주차)
 - [boostCamp 9주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-9주차)
-
+- [boostCamp 10주차](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/wiki/boostcamp-10%EC%A3%BC%EC%B0%A8)
 ## [발표 & 학습자료](https://github.com/happyBeagle/kakao_arena_brunch_study_JKW/issues/1)
